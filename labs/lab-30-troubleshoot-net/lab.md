@@ -40,7 +40,10 @@ kubectl get pods -l app=web --show-labels
 **Expected result:** the selector says `{"app":"wrong"}` while the pods are labelled
 `app=web`. **An empty endpoint list always means selector-versus-label**, and it is the
 single most common Service bug.
-
+```
+k get ep
+```
+**Expected result:** the end point was null***
 Fix:
 
 ```bash
