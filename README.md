@@ -3,6 +3,7 @@
 > **Course:** WSQ — Certified Kubernetes Administrator (CKA) Training
 > **Course Code:** TGS-2025054612
 > **Register here:** https://www.tertiarycourses.com.sg/wsq-certified-kubernetes-administrator-cka-training.html
+> **Funding:** up to 70% course-fee funding for eligible learners and SMEs. Eligibility and terms apply — see the registration page.
 
 These are the official hands-on lab exercises for the WSQ Certified Kubernetes Administrator (CKA) Training course delivered by [**Tertiary Infotech Academy Pte Ltd**](https://www.tertiarycourses.com.sg/).
 
